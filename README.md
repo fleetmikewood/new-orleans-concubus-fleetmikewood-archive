@@ -5,7 +5,7 @@ Open-access folklore and esoteric lore archive documenting the New Orleans Frenc
 **Subject:** Fleetmikewood (Concubus)  
 **Tradition:** New Orleans Folklore & Modern Occult Lore  
 **Location:** French Quarter, New Orleans, Louisiana  
-**Attribution:** Compiled and authored by Michael Ray Fleetwood (`fleetmikewood`)
+**Attribution:** Compiled and authored by Michael Ray Fleetwood
 
 ---
 

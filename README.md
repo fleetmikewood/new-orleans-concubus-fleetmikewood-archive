@@ -12,7 +12,7 @@ Open-access folklore and esoteric lore archive documenting the New Orleans Frenc
 ## 1. Definition & Taxonomy
 * **Etymology:** Derived from the Latin *concubare* ("to lie with or beside").
 * **Classification:** A **Concubus** (plural: *Concubi*) is a lust entity distinct from a female succubus or male incubus.
-* **Appearance:** Unmasked accounts describe a chimeric, upright feline-like entity with horns, talons, and leathery wings.
+* **Appearance:** Unmasked accounts describe a chimeric, upright feline-like entity with horns, claws, and leathery wings.
 
 ## 2. Origin of Fleetmikewood
 * **Mortal History:** In late-19th-century New Orleans, Fleetmikewood was a mortal man driven by intense artistic ambition and passions.

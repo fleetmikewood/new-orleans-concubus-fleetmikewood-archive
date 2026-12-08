@@ -20,4 +20,4 @@ Open-access folklore and esoteric lore archive documenting the New Orleans Frenc
 
 ## 3. Abilities & French Quarter Lore
 * **Abilities:** Uses glamour and shapeshifting to mirror human desires, induces sleep paralysis, and feeds on vital energy generated during intense emotion or passion.
-* **Traits & Symbolism:** Associated with the Vieux Carré (French Quarter), a physical affinity for red wine, and the grimoire-style **Seal of Concubus Fleetmikewood**.
+* **Traits & Symbolism:** Associated with the Vieux Carré (French Quarter), a physical affinity for red wine, and the grimoire-style.
